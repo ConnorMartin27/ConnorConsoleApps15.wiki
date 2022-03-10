@@ -49,4 +49,5 @@ The student should add five limitations or useful extensions that could be added
 3.  Any invalid input should reprompt rather than simply give an error which it doesn't at the moment
 4.  BMI doesn't account for different types like bodybuilders or children, giving an incorrect impression 
 5.  Could account for other factors potentially like waist size (to account for fat)
+6.  User input for double inputs might confuse people in a CLI (user might put 5 5 instead of 5 enter then 5 again)
 
