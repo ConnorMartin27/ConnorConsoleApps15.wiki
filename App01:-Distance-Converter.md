@@ -41,6 +41,9 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 
 ## Required Screen Shots
+![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot1.PNG)
+![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot3.PNG)
+![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App01/screenshot2.PNG)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 ### Evaluation
