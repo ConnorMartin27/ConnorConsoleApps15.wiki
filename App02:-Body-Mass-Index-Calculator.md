@@ -19,16 +19,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Advanced Features
 
-*  Allows users a choice of imperial units or metric units
-*  Imperial Units: weight in stones and pounds, height in feet and inches
-*  Metric Units: weight in Kilograms, height in metres
-*  Calculates and displays their BMI value in imperial or metric.
-      BMI = (weight in kg) / (height in metres)2
-      BMI = (weight in pounds) x 703 / (height in inches)2
-*  Add code to your project so that the use can choose between App01 and App02
-*  Displays a message explaining to BAME groups their extra risks.
-*  Outputs error message when an invalid number is entered
-*  Outputs an error message when an invalid choice is entered
+1.  Allows users a choice of imperial units or metric units
+2.  Imperial Units: weight in stones and pounds, height in feet and inches
+3.  Metric Units: weight in Kilograms, height in metres
+4.  Calculates and displays their BMI value in imperial or metric.
+       BMI = (weight in kg) / (height in metres)2
+       BMI = (weight in pounds) x 703 / (height in inches)2
+5.  Add code to your project so that the use can choose between App01 and App02
+6.  Displays a message explaining to BAME groups their extra risks.
+7.  Outputs error message when an invalid number is entered
+8.  Outputs an error message when an invalid choice is entered
 
 ## Outstanding Features
 
