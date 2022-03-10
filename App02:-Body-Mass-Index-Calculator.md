@@ -25,6 +25,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4.  Calculates and displays their BMI value in imperial or metric.
 
        BMI = (weight in kg) / (height in metres)2
+
        BMI = (weight in pounds) x 703 / (height in inches)2
 
 5.  Add code to your project so that the use can choose between App01 and App02
