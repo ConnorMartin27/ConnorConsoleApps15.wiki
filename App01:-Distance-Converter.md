@@ -43,3 +43,11 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ## Feature Testing
 ### Unit Testing (50% of Testing)
+### Evaluation
+_The student should add five limitations or useful extensions that could be added to the application_
+
+    1. Prompting and restarting instead of just outputting "invalid unit"
+    2. More unit conversions, making use of the enum to centralise selection and variables like the conversion sum.
+    3. Better display (eg you converted 200 miles to x feet")
+    4. Selection should accommodate the number or the english word (eg accept 1 or "miles" to select miles)
+
