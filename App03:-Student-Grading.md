@@ -30,10 +30,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1.  Imperial or metric should be interchangeable (so height in feet inches and weight in kg)
-2.  Repetition in code needs to be fixed (variables won't exit the if scope for some reason)
-3.  Any invalid input should reprompt rather than simply give an error which it doesn't at the moment
-4.  BMI doesn't account for different types like bodybuilders or children, giving an incorrect impression 
-5.  Could account for other factors potentially like waist size (to account for fat)
-6.  User input for double inputs might confuse people in a CLI (user might put 5 5 instead of 5 enter then 5 again)
+1.  "Try again" on inputting mark or id should input original figure instead of reseting entire function
+2.  Potentially selecting data to profile based on needed criteria (age, gender, etc)
+3.  Data is just session based but could be extended to a database in order to maintain permanency.
+4.  Method of changing mark could instead be based on cretia chosen (e.g name) WITH accomodation for secondary choices (eg 2 students with the same name)
+5.  Catches for invalid ids or duplicate ids
 
