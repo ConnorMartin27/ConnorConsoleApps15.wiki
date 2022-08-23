@@ -18,7 +18,8 @@ This is a simple rock paper scissors game against the
     Ask the player at the end of a game if they want to play again. - Done
     Restart the game if required. - Done
 
-
+## Game Use Case Diagram (20 Marks)
+![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App06/umlDiagram.PNG)
 
 ## Testing
 ![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App06/Screenshot1.PNG)
