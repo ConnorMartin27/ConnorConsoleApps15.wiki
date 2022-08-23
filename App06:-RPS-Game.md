@@ -19,7 +19,7 @@ This is a simple rock paper scissors game against the
     Restart the game if required. - Done
 
 ## Game Use Case Diagram (20 Marks)
-![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App06/umlDiagram.PNG)
+![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App06/umlDiagram.png)
 
 ## Testing
 ![](https://github.com/ConnorMartin27/ConnorConsoleApps15/blob/master/ConsoleAppProject/App06/Screenshot1.PNG)
